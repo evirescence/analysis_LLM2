@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "total_processed": 5,
+    "model": "deepseek-ai/DeepSeek-V4-Pro:novita",
+    "provider": "novita via huggingface router",
+    "source": "mymoviedb.csv"
+  },
+  "movies": [
+    {
+      "title": "The Commando",
+      "mood": "thrilling",
+      "target_audience": "adults",
+      "themes": [
+        "family protection",
+        "crime",
+        "corruption",
+        "high stakes"
+      ],
+      "recommended_for": "Fans of intense action thrillers where a protagonist must protect their family at all costs.",
+      "complexity": "moderate",
+      "has_twist": false,
+      "vote_average": "6.6",
+      "release_date": "2022-01-07",
+      "genre": "Action, Crime, Thriller"
+    },
+    {
+      "title": "Scream",
+      "mood": "scary",
+      "target_audience": "teens",
+      "themes": [
+        "horror",
+        "mystery",
+        "serial killer",
+        "secrets"
+      ],
+      "recommended_for": "Horror fans who enjoy a classic whodunit slasher with a new generation of targets.",
+      "complexity": "moderate",
+      "has_twist": false,
+      "vote_average": "6.8",
+      "release_date": "2022-01-12",
+      "genre": "Horror, Mystery, Thriller"
+    },
+    {
+      "title": "Kimi",
+      "mood": "thrilling",
+      "target_audience": "adults",
+      "themes": [
+        "isolation",
+        "justice",
+        "overcoming fear",
+        "surveillance"
+      ],
+      "recommended_for": "Viewers who appreciate suspenseful, tech-driven thrillers centered on a strong, confined protagonist.",
+      "complexity": "simple",
+      "has_twist": false,
+      "vote_average": "6.3",
+      "release_date": "2022-02-10",
+      "genre": "Thriller"
+    },
+    {
+      "title": "Fistful of Vengeance",
+      "mood": "adventurous",
+      "target_audience": "adults",
+      "themes": [
+        "revenge",
+        "ancient evil",
+        "superpowers",
+        "saving the world"
+      ],
+      "recommended_for": "Fans of martial arts action and fantasy looking for a high-energy, superpowered revenge mission.",
+      "complexity": "moderate",
+      "has_twist": false,
+      "vote_average": "5.3",
+      "release_date": "2022-02-17",
+      "genre": "Action, Crime, Fantasy"
+    },
+    {
+      "title": "Eternals",
+      "mood": "adventurous",
+      "target_audience": "all_ages",
+      "themes": [
+        "immortality",
+        "destiny",
+        "ancient enemies",
+        "unity"
+      ],
+      "recommended_for": "Fans of epic superhero and sci-fi adventures exploring ancient beings and their impact on humanity.",
+      "complexity": "moderate",
+      "has_twist": false,
+      "vote_average": "7.2",
+      "release_date": "2021-11-03",
+      "genre": "Science Fiction"
+    }
+  ]
+}
